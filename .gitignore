@@ -1,0 +1,14 @@
+.worktrees
+
+vendor
+web/app/node_modules
+
+*.sqlite
+*.sqlite-journal
+*.sqlite-shm
+*.sqlite-wal
+
+custom-gcl
+
+# Docs build artifacts
+docs/build/

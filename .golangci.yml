@@ -1,0 +1,57 @@
+version: "2"
+
+run:
+  allow-parallel-runners: true
+
+linters:
+  enable:
+    - bidichk
+    - bodyclose
+    - goprintffuncname
+    - govet
+    - importas
+    - ineffassign
+    - makezero
+    - prealloc
+    - predeclared
+    - promlinter
+    - rowserrcheck
+    - staticcheck
+    - tagalign
+    - testifylint
+    - tparallel
+    - unconvert
+    - wastedassign
+    - whitespace
+    - unused
+    # - rill
+  disable:
+    - errname
+    - errcheck
+  settings:
+    staticcheck:
+      checks:
+        - "all"
+        - "-SA1019"
+        - "-ST1000"
+        - "-ST1003"
+        - "-ST1005"
+        - "-ST1012"
+        - "-ST1020"
+        - "-SA5010"
+    # custom:
+    #   rill:
+    #     type: "module"
+    #     original-url: "github.com/sllt/rill/analyzer"
+    #     settings:
+    #       checkprivatereturnvalues: true
+
+
+formatters:
+  enable:
+    - gofmt
+    # - goimports
+  settings:
+    goimports:
+      local-prefixes:
+        - "github.com/sllt/rill"
